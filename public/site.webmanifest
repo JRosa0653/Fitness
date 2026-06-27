@@ -1,0 +1,13 @@
+{
+  "name": "FitForce Store",
+  "short_name": "FitForce",
+  "description": "Premium fitness equipment for every goal.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0B0B0B",
+  "theme_color": "#00E676",
+  "icons": [
+    { "src": "/favicon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

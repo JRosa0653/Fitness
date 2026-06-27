@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<!-- PRIMARY META -->
+<title>FitForce Store — Premium Fitness Equipment</title>
+<meta name="description" content="Premium fitness equipment for every goal. Shop barbells, dumbbells, cardio machines, and more. Free shipping over $75."/>
+<meta name="keywords" content="fitness equipment, gym equipment, barbells, dumbbells, kettlebells, cardio machines, home gym"/>
+<meta name="author" content="FitForce Store"/>
+<meta name="robots" content="index, follow"/>
+<meta name="theme-color" content="#00E676"/>
+
+<!-- FAVICON -->
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"/>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
+
+<!-- OPEN GRAPH -->
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="FitForce Store"/>
+<meta property="og:title" content="FitForce Store — Premium Fitness Equipment"/>
+<meta property="og:description" content="Premium fitness equipment for every goal. Shop barbells, dumbbells, cardio machines. Free shipping over $75. Trusted by 50,000+ athletes."/>
+<meta property="og:image" content="/og-image.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="FitForce Store — Train Stronger. Live Better."/>
+
+<!-- TWITTER CARD -->
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:site" content="@fitforcestore"/>
+<meta name="twitter:title" content="FitForce Store — Premium Fitness Equipment"/>
+<meta name="twitter:description" content="Premium fitness equipment for every goal. Free shipping over $75. 🏋️"/>
+<meta name="twitter:image" content="/og-image.jpg"/>
+
+<!-- SCHEMA.ORG -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Store",
+  "name": "FitForce Store",
+  "description": "Premium fitness equipment for every goal.",
+  "url": "https://fitforce.store",
+  "logo": "/favicon-512.png",
+  "image": "/og-image.jpg",
+  "priceRange": "$$",
+  "foundingDate": "2018",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "50000",
+    "bestRating": "5"
+  },
+  "sameAs": [
+    "https://instagram.com/fitforcestore",
+    "https://twitter.com/fitforcestore"
+  ]
+}
+</script>
+
+<!-- FONTS & ICONS -->
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.0.0/dist/tabler-icons.min.css"/>
+
+<!-- VITE ENTRY -->
+<script type="module" src="/src/js/main.js"></script>
+<link rel="stylesheet" href="/src/css/main.css"/>
+</head>
+<body>
+
+<!-- PROMO BAR -->
+<div class="promo-bar" id="promoBanner">
+  <span id="promoBannerText">⚡ Summer Sale — up to 40% off. Free shipping on orders over $75.</span>
+  <button onclick="this.parentElement.style.display='none'" aria-label="Close">✕</button>
+</div>
+
+<!-- NAV -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner wrap">
+    <a href="#" class="logo"><span class="logo-fit">Fit</span><span class="logo-force">Force</span></a>
+    <div class="nav-links">
+      <a href="#shop">Shop</a>
+      <a href="#categories">Categories</a>
+      <a href="#deals">Deals</a>
+      <a href="#about">About</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-right">
+      <select class="lang-select" id="langSelect" aria-label="Language">
+        <option value="en">🌐 EN</option>
+        <option value="es">ES</option>
+        <option value="fr">FR</option>
+        <option value="de">DE</option>
+        <option value="pt">PT</option>
+      </select>
+      <button class="cart-btn" id="cartBtn" aria-label="Shopping cart">
+        <i class="ti ti-shopping-cart"></i> Cart
+        <span class="cart-badge" id="cartCount">0</span>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <i class="ti ti-menu-2"></i>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#shop">Shop</a>
+    <a href="#categories">Categories</a>
+    <a href="#deals">Deals</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-bg-img"></div>
+  <div class="wrap hero-content">
+    <div class="hero-badge">
+      <span class="pulse-dot"></span>
+      <span id="heroBadgeText">New arrivals just dropped</span>
+    </div>
+    <h1 id="heroHeadline">Train Stronger.<br><span class="text-green">Live Better.</span></h1>
+    <p id="heroSubheadline">Premium fitness equipment for every goal — from home gyms to elite training facilities.</p>
+    <div class="hero-btns">
+      <a href="#shop" class="btn-primary" id="heroBtn1">Shop Now</a>
+      <a href="#categories" class="btn-outline" id="heroBtn2">Explore Categories</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-num" id="statCustomers">50K+</div><div class="stat-lbl">Happy customers</div></div>
+      <div class="stat"><div class="stat-num" id="statProducts">1,200+</div><div class="stat-lbl">Products</div></div>
+      <div class="stat"><div class="stat-num" id="statRating">4.9★</div><div class="stat-lbl">Avg. rating</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SEARCH -->
+<div class="search-bar wrap" id="shop">
+  <i class="ti ti-search"></i>
+  <input type="text" id="searchInput" placeholder="Search equipment, brands, categories…"/>
+</div>
+
+<!-- CATEGORIES -->
+<section class="section" id="categories">
+  <div class="wrap">
+    <div class="section-header">
+      <h2 class="section-title">Categories</h2>
+      <a href="#" class="section-link">View all →</a>
+    </div>
+    <div class="cats-row" id="catsRow"></div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="section" id="deals">
+  <div class="wrap">
+    <div class="section-header">
+      <h2 class="section-title">Best Sellers</h2>
+      <a href="#" class="section-link">View all →</a>
+    </div>
+    <div class="products-grid" id="productsGrid"></div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="section why-section">
+  <div class="wrap">
+    <div class="section-header"><h2 class="section-title">Why Choose FitForce</h2></div>
+    <div class="why-grid">
+      <div class="why-card"><div class="why-icon">🚀</div><h3>Fast Shipping</h3><p>Free 2-day delivery on orders over $75 across the US.</p></div>
+      <div class="why-card"><div class="why-icon">🏆</div><h3>Pro Quality</h3><p>Commercial-grade equipment trusted by trainers nationwide.</p></div>
+      <div class="why-card"><div class="why-icon">🔄</div><h3>60-Day Returns</h3><p>Not happy? Return anything within 60 days, no questions asked.</p></div>
+      <div class="why-card"><div class="why-icon">🛡️</div><h3>5-Year Warranty</h3><p>Every product backed by our ironclad warranty guarantee.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section" id="testimonials">
+  <div class="wrap">
+    <div class="section-header"><h2 class="section-title">What Coaches Say</h2></div>
+    <div class="testi-grid" id="testiGrid"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about-section" id="about">
+  <div class="wrap about-inner">
+    <div class="about-img">
+      <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600&q=80" alt="FitForce warehouse" loading="lazy"/>
+    </div>
+    <div class="about-text">
+      <div class="hero-badge" style="margin-bottom:1rem"><span class="pulse-dot"></span><span>Our Story</span></div>
+      <h2 id="aboutTitle">Built by athletes, for athletes.</h2>
+      <p id="aboutText">FitForce started in 2018 with one mission: make professional-grade fitness equipment accessible to everyone. From home gyms to commercial facilities, we supply the tools that help people reach their goals.</p>
+      <ul class="about-list">
+        <li>✅ 50,000+ happy customers worldwide</li>
+        <li>✅ Trusted by 2,000+ certified trainers</li>
+        <li>✅ ISO-certified quality standards</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="section newsletter-section" id="contact">
+  <div class="wrap">
+    <div class="newsletter-box">
+      <h2 id="nlTitle">Get fit. Stay informed.</h2>
+      <p id="nlSubtitle">Join 50,000+ athletes. Get deals, new arrivals, and training tips first.</p>
+      <form class="nl-form" id="nlForm">
+        <input type="text" id="leadName" placeholder="Your name" required/>
+        <input type="email" id="leadEmail" placeholder="your@email.com" required/>
+        <button type="submit" class="btn-primary">Subscribe Free</button>
+      </form>
+      <p class="nl-privacy">No spam, ever. Unsubscribe anytime.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="margin-bottom:12px"><span class="logo-fit">Fit</span><span class="logo-force">Force</span></div>
+        <p style="font-size:12px;color:#666;line-height:1.6">Premium fitness equipment for every goal.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><i class="ti ti-brand-instagram"></i></a>
+          <a href="#" aria-label="Twitter/X"><i class="ti ti-brand-x"></i></a>
+          <a href="#" aria-label="YouTube"><i class="ti ti-brand-youtube"></i></a>
+          <a href="#" aria-label="TikTok"><i class="ti ti-brand-tiktok"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#">About us</a><a href="#">Careers</a><a href="#">Blog</a><a href="#">Press</a>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <a href="#">Help center</a><a href="#">Returns</a><a href="#">Warranty</a><a href="#">Contact</a>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <a href="#">New arrivals</a><a href="#">Best sellers</a><a href="#">Deals</a><a href="#">Gift cards</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 FitForce Store. All rights reserved.</span>
+      <span>Privacy · Terms · Cookies</span>
+    </div>
+  </div>
+</footer>
+
+<!-- BACK TO TOP -->
+<button class="back-top" id="backTop" aria-label="Back to top">
+  <i class="ti ti-arrow-up"></i>
+</button>
+
+<!-- CART SIDEBAR -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-sidebar" id="cartSidebar">
+  <div class="cart-header">
+    <h3>Shopping Cart</h3>
+    <button id="cartClose" aria-label="Close cart"><i class="ti ti-x"></i></button>
+  </div>
+  <div class="cart-items" id="cartItems"><p class="cart-empty">Your cart is empty.</p></div>
+  <div class="cart-footer" id="cartFooter" style="display:none">
+    <div class="cart-total">Total: <strong id="cartTotal">$0</strong></div>
+    <button class="btn-primary" style="width:100%" id="checkoutBtn">Checkout →</button>
+  </div>
+</aside>
+
+<!-- FITCOACH AI CHAT -->
+<div class="chat-bubble" id="chatBubble">
+  <div class="chat-window" id="chatWindow">
+    <div class="chat-header">
+      <div class="chat-avatar">
+        <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+          <rect x="0" y="13" width="5" height="6" rx="1.5" fill="#00E676"/>
+          <rect x="27" y="13" width="5" height="6" rx="1.5" fill="#00E676"/>
+          <rect x="3" y="14.5" width="5" height="3" rx="1" fill="#00E676"/>
+          <rect x="24" y="14.5" width="5" height="3" rx="1" fill="#00E676"/>
+          <rect x="8" y="7" width="16" height="18" rx="4" fill="#00E676"/>
+          <rect x="10" y="9.5" width="12" height="10" rx="2" fill="#0d1a12"/>
+          <rect x="11.5" y="12" width="3.5" height="3" rx="1" fill="#00E676"/>
+          <rect x="17" y="12" width="3.5" height="3" rx="1" fill="#00E676"/>
+          <circle cx="12.5" cy="12.8" r=".7" fill="#fff"/>
+          <circle cx="18" cy="12.8" r=".7" fill="#fff"/>
+          <path d="M12.5 17.5 Q16 19.5 19.5 17.5" stroke="#00E676" stroke-width="1.3" stroke-linecap="round" fill="none"/>
+          <rect x="14.5" y="3" width="3" height="4" rx="1" fill="#00E676"/>
+          <circle cx="16" cy="2.5" r="1.5" fill="#00E676"/>
+          <circle cx="16" cy="2.5" r=".7" fill="#0d1a12"/>
+          <rect x="10" y="24" width="4" height="5" rx="1.5" fill="#00E676"/>
+          <rect x="18" y="24" width="4" height="5" rx="1.5" fill="#00E676"/>
+        </svg>
+      </div>
+      <div class="chat-info">
+        <div class="chat-name">FitCoach AI</div>
+        <div class="chat-status">● Online — ask me anything</div>
+      </div>
+      <button class="chat-close" id="chatClose" aria-label="Close">✕</button>
+    </div>
+    <div class="chat-msgs" id="chatMsgs">
+      <div class="msg msg-bot"><div class="bubble">Hey! 💪 I'm FitCoach AI. Tell me your fitness goals and I'll find the perfect gear for you!</div></div>
+    </div>
+    <div class="chat-chips" id="chatChips">
+      <span class="chip" data-q="Home gym setup under $500">Home gym $500</span>
+      <span class="chip" data-q="Best cardio machines for weight loss">Cardio picks</span>
+      <span class="chip" data-q="Dumbbells vs kettlebells which is better">Dumbbells vs KB</span>
+      <span class="chip" data-q="Beginner workout package recommendation">Beginner pack</span>
+    </div>
+    <div class="chat-input-row">
+      <input class="chat-input" id="chatInput" type="text" placeholder="Ask about equipment…"/>
+      <button class="chat-send" id="chatSend" aria-label="Send"><i class="ti ti-send"></i></button>
+    </div>
+  </div>
+  <button class="chat-btn" id="chatToggle" aria-label="Open FitCoach AI">
+    <svg width="30" height="30" viewBox="0 0 32 32" fill="none">
+      <rect x="0" y="13" width="5" height="6" rx="1.5" fill="#000"/>
+      <rect x="27" y="13" width="5" height="6" rx="1.5" fill="#000"/>
+      <rect x="3" y="14.5" width="5" height="3" rx="1" fill="#000"/>
+      <rect x="24" y="14.5" width="5" height="3" rx="1" fill="#000"/>
+      <rect x="8" y="7" width="16" height="18" rx="4" fill="#000"/>
+      <rect x="10" y="9.5" width="12" height="10" rx="2" fill="#00E676"/>
+      <rect x="11.5" y="12" width="3.5" height="3" rx="1" fill="#000"/>
+      <rect x="17" y="12" width="3.5" height="3" rx="1" fill="#000"/>
+      <circle cx="12.5" cy="12.8" r=".7" fill="#00E676"/>
+      <circle cx="18" cy="12.8" r=".7" fill="#00E676"/>
+      <path d="M12.5 17.5 Q16 19.5 19.5 17.5" stroke="#000" stroke-width="1.3" stroke-linecap="round" fill="none"/>
+      <rect x="14.5" y="3" width="3" height="4" rx="1" fill="#000"/>
+      <circle cx="16" cy="2.5" r="1.5" fill="#000"/>
+      <circle cx="16" cy="2.5" r=".7" fill="#00E676"/>
+      <rect x="10" y="24" width="4" height="5" rx="1.5" fill="#000"/>
+      <rect x="18" y="24" width="4" height="5" rx="1.5" fill="#000"/>
+    </svg>
+  </button>
+</div>
+
+<!-- ADMIN PANEL -->
+<div class="admin-bubble" id="adminBubble">
+  <div class="admin-panel" id="adminPanel">
+    <div class="admin-header">
+      <div style="display:flex;align-items:center;gap:8px">
+        <i class="ti ti-settings" style="color:var(--green);font-size:15px"></i>
+        <span>Admin Panel</span>
+      </div>
+      <button class="admin-close" id="adminClose">✕</button>
+    </div>
+    <div class="admin-tabs">
+      <button class="atab active" data-tab="content">Content</button>
+      <button class="atab" data-tab="seo">SEO</button>
+      <button class="atab" data-tab="leads">Leads</button>
+      <button class="atab" data-tab="products">Products</button>
+    </div>
+
+    <div class="tab-pane active" id="tab-content">
+      <div class="admin-field"><label>Hero Headline</label><input type="text" data-edit="heroHeadline" value="Train Stronger. Live Better."/></div>
+      <div class="admin-field"><label>Hero Subheadline</label><textarea data-edit="heroSubheadline" rows="2">Premium fitness equipment for every goal — from home gyms to elite training facilities.</textarea></div>
+      <div class="admin-field"><label>Hero Badge</label><input type="text" data-edit="heroBadgeText" value="New arrivals just dropped"/></div>
+      <div class="admin-field"><label>Promo Banner</label><input type="text" data-edit="promoBannerText" value="⚡ Summer Sale — up to 40% off. Free shipping on orders over $75."/></div>
+      <div class="admin-field"><label>About Title</label><input type="text" data-edit="aboutTitle" value="Built by athletes, for athletes."/></div>
+      <div class="admin-field"><label>About Text</label><textarea data-edit="aboutText" rows="2">FitForce started in 2018 with one mission: make professional-grade fitness equipment accessible to everyone.</textarea></div>
+      <div class="admin-field"><label>Newsletter Title</label><input type="text" data-edit="nlTitle" value="Get fit. Stay informed."/></div>
+      <div class="admin-field"><label>Stat: Customers</label><input type="text" data-edit="statCustomers" value="50K+"/></div>
+      <div class="admin-field"><label>Stat: Products</label><input type="text" data-edit="statProducts" value="1,200+"/></div>
+      <button class="admin-save-btn" id="saveContentBtn">💾 Save Content</button>
+    </div>
+
+    <div class="tab-pane" id="tab-seo">
+      <div class="seo-score-box">
+        <div class="seo-score-num" id="seoScore">96</div>
+        <div class="seo-score-lbl">SEO Score</div>
+        <div class="seo-bar"><div class="seo-bar-fill" id="seoBarFill" style="width:96%"></div></div>
+      </div>
+      <div class="admin-field"><label>Page Title <span class="char-count" id="titleCount">0/60</span></label><input type="text" id="seoTitle" maxlength="60" value="FitForce Store — Premium Fitness Equipment"/></div>
+      <div class="admin-field"><label>Meta Description <span class="char-count" id="descCount">0/160</span></label><textarea id="seoDesc" rows="3" maxlength="160">Premium fitness equipment for every goal. Shop barbells, dumbbells, cardio machines, and more. Free shipping over $75.</textarea></div>
+      <div class="admin-field"><label>Keywords</label><input type="text" id="seoKeywords" value="fitness equipment, gym equipment, barbells, dumbbells, cardio"/></div>
+      <div class="admin-field"><label>OG Title</label><input type="text" id="seoOgTitle" value="FitForce Store — Premium Fitness Equipment"/></div>
+      <div class="admin-field"><label>OG Description</label><input type="text" id="seoOgDesc" value="Premium fitness equipment for every goal."/></div>
+      <div class="seo-tips" id="seoTips"></div>
+      <button class="admin-save-btn" id="saveSeoBtn">💾 Apply SEO</button>
+    </div>
+
+    <div class="tab-pane" id="tab-leads">
+      <div class="leads-summary">
+        <div class="lead-stat"><div class="lead-stat-num" id="totalLeads">0</div><div class="lead-stat-lbl">Total</div></div>
+        <div class="lead-stat"><div class="lead-stat-num" id="todayLeads">0</div><div class="lead-stat-lbl">Today</div></div>
+        <div class="lead-stat"><div class="lead-stat-num" id="convRate">0%</div><div class="lead-stat-lbl">Conv.</div></div>
+      </div>
+      <div class="leads-filters">
+        <input type="text" id="leadSearch" placeholder="Search leads…"/>
+        <select id="leadFilter">
+          <option value="">All</option>
+          <option value="newsletter">Newsletter</option>
+          <option value="cart">Cart</option>
+          <option value="chat">Chat</option>
+        </select>
+      </div>
+      <div class="leads-table" id="leadsTable"></div>
+      <button class="admin-save-btn" id="exportLeadsBtn" style="background:rgba(0,230,118,0.08);color:var(--green);border:0.5px solid rgba(0,230,118,0.3)">📥 Export CSV</button>
+    </div>
+
+    <div class="tab-pane" id="tab-products">
+      <button class="admin-save-btn" id="addProductBtn">+ Add Product</button>
+      <div id="productsAdminList"></div>
+    </div>
+  </div>
+  <button class="admin-btn" id="adminToggle" title="Admin Panel" aria-label="Admin Panel">
+    <i class="ti ti-settings"></i>
+  </button>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+</body>
+</html>
